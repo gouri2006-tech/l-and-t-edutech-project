@@ -24,21 +24,9 @@ Google Fonts (Playfair Display, Open Sans)
 
 Placeholder Images (Unsplash, Pexels)
 
-Features:
-
-Fully responsive layout for mobile, tablet, and desktop
-
-Styled menu sections with categorized dishes
-
-Highlighted daily specials section
-
-Contact form with validation
-
-Elegant color scheme and typography for branding
-
 Team Roles for Project 1:
 
-Riya Lalichen – 2461024 – riya.lalichen@btech.christuniversity.in
+Riya Lalichen – 2461024 – ria.lalichen@btech.christuniversity.in
 Role: Developer (HTML/CSS structure and responsiveness)
 
 Gourilekshmi – 2461010 – gourilekshmi.s@btech.christuniversity.in
@@ -90,21 +78,9 @@ Google Fonts (Montserrat, Lora)
 
 Placeholder Images (Unsplash, Pexels)
 
-Features:
-
-Modern, clean visual style with large imagery
-
-Fully responsive design for all devices
-
-Image gallery with hover effects
-
-Showcases multiple interior design themes
-
-Customer testimonials slider (optional JS integration)
-
 Team Roles for Project 2:
 
-Riya Lalichen – 2461024 – riya.lalichen@btech.christuniversity.in
+Riya Lalichen – 2461024 – ria.lalichen@btech.christuniversity.in
 Role: Designer (color palette, images, layout aesthetics)
 
 Gourilekshmi – 2461010 – gourilekshmi.s@btech.christuniversity.in
@@ -123,3 +99,22 @@ Edit
     css/style.css
     images/
     Project_Report_Interior_Design_Website.docx
+README.txt
+Repository:
+GitHub: https://github.com/riya-lalichen/Front-End-UI-UX-Webpage-Design
+
+How to Run:
+
+Download or clone the repository.
+
+Open the respective project folder.
+
+Double-click index.html (or desired HTML file) to open in your browser.
+
+Ensure the css and images folders remain in the same directory as index.html.
+
+License / Acknowledgements:
+
+Fonts: Google Fonts (Playfair Display, Open Sans for Restaurant; Montserrat, Lora for Interior Design)
+
+Images: Unsplash.com, Pexels.com, user-provided images
